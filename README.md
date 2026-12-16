@@ -11,16 +11,6 @@ Hi, I'm Kent. I play chess and I like building websites. Most of what I make is 
 - **Contact**: GitHub and LinkedIn
 - A small click sound on buttons and cards (there's a speaker button in the corner to turn it off)
 
-## Files
-
-| File | What it's for |
-| --- | --- |
-| `index.html` | The whole website (HTML, CSS and JS in one file) |
-| `favicon.svg`, `favicon.ico`, `favicon-48.png`, `favicon-192.png` | Browser tab and Google search icon |
-| `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest` | Phone and home screen icons |
-| `og-image.png` | Preview image when the link is shared |
-| `robots.txt`, `sitemap.xml` | Help Google find and read the site |
-
 ## Editing
 
 - **Project screenshots:** put images in an `img/` folder, then uncomment the `<img>` line inside each project card in `index.html`.

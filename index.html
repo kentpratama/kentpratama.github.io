@@ -184,7 +184,7 @@
         Hi, I'm Kent. I play chess and I like building websites. Most of what I make is
         about chess, and the rest is just stuff I wanted to exist.
       </p>
-      <div class="chips"><span>Chess</span><span>Web building</span><span>Always learning</span></div>
+      <div class="chips"><span>Chess</span><span>Web Builder</span><span>Always Learning</span></div>
     </header>
 
     <main>
@@ -283,7 +283,7 @@
           o.frequency.setValueAtTime(1200, t);
           o.frequency.exponentialRampToValueAtTime(380, t + 0.07);
           g.gain.setValueAtTime(0.0001, t);
-          g.gain.exponentialRampToValueAtTime(0.14, t + 0.005);
+          g.gain.exponentialRampToValueAtTime(0.7, t + 0.004);
           g.gain.exponentialRampToValueAtTime(0.0001, t + 0.1);
           o.connect(g); g.connect(ctx.destination);
           o.start(t); o.stop(t + 0.11);
